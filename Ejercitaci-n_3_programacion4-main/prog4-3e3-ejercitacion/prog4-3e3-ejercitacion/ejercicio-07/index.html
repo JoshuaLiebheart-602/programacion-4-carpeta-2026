@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Ejercicio 7 - Promesas Personalizadas</title>
+  <link rel="stylesheet" href="estilos.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="contenedor">
+    <h1>Autenticación Simulada</h1>
+    <p class="pista">Credenciales válidas: usuario <strong>admin</strong> / contraseña <strong>1234</strong></p>
+
+    <form id="form-login">
+      <label for="usuario">Usuario</label>
+      <input type="text" id="usuario" required>
+
+      <label for="clave">Contraseña</label>
+      <input type="password" id="clave" required>
+
+      <button type="submit" id="btn-login">Ingresar</button>
+    </form>
+
+    <p id="estado-login" class="mensaje"></p>
+  </main>
+</body>
+</html>

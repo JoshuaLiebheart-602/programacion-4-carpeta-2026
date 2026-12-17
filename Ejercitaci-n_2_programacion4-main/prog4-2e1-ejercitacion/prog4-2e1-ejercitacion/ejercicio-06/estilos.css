@@ -1,0 +1,10 @@
+#titulo-principal {
+  font-size: 36px;
+}
+
+.texto-resaltado {
+  color: red;
+  background-color: #fff9c4;
+  border: 2px solid red;
+  padding: 8px;
+}

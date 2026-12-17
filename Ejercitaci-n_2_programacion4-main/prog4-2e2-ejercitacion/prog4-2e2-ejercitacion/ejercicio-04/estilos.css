@@ -1,0 +1,12 @@
+body {
+  background-color: #f4f4f4;
+  font-family: sans-serif;
+}
+
+.tarjeta {
+  background-color: #ffffff;
+  padding: 20px;
+  margin: 15px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}

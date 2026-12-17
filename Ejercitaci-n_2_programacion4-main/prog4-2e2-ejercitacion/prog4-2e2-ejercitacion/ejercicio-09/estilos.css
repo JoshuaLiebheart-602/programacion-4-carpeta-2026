@@ -1,0 +1,31 @@
+body {
+  font-family: sans-serif;
+}
+
+.contenedor-flex {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 20px;
+  background-color: #f1f5f9;
+}
+
+.caja {
+  width: 30%;
+  padding: 24px;
+  text-align: center;
+  border-radius: 6px;
+  font-weight: bold;
+}
+
+.caja-1 {
+  background-color: #fde68a;
+}
+
+.caja-2 {
+  background-color: #a7f3d0;
+}
+
+.caja-3 {
+  background-color: #bfdbfe;
+}

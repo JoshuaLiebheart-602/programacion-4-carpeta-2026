@@ -1,0 +1,38 @@
+body {
+  font-family: system-ui, sans-serif;
+  background-color: #f8fafc;
+  padding: 2rem;
+}
+
+.contenedor {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.cargando {
+  color: #2563eb;
+  font-weight: bold;
+}
+
+.error {
+  color: #dc2626;
+  font-weight: bold;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  margin-top: 1rem;
+}
+
+th, td {
+  border: 1px solid #cbd5e1;
+  padding: 0.75rem;
+  text-align: left;
+}
+
+th {
+  background-color: #1e293b;
+  color: #fff;
+}

@@ -1,0 +1,12 @@
+{
+  "name": "ejercicio-05-scripts",
+  "version": "1.0.0",
+  "description": "Automatización de tareas con scripts en package.json",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "bienvenida": "node -e \"console.log('¡Bienvenido al entorno de desarrollo Node.js!')\""
+  },
+  "author": "Valentín Ortega",
+  "license": "ISC"
+}

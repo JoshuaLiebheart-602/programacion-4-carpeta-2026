@@ -1,0 +1,22 @@
+.caja {
+  padding: 8px;
+  border: 1px solid #333;
+  margin-bottom: 8px;
+  font-family: Arial, sans-serif;
+}
+
+.bloque-1 {
+  background-color: #fecaca;
+}
+
+.bloque-2 {
+  background-color: #bbf7d0;
+}
+
+.inline-1 {
+  background-color: #fef08a;
+}
+
+.inline-2 {
+  background-color: #bae6fd;
+}

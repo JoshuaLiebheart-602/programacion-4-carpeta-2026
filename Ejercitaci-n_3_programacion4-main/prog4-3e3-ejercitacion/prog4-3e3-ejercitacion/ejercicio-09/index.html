@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Ejercicio 9 - Pestañas (Tabs) Interactivas</title>
+  <link rel="stylesheet" href="estilos.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="contenedor">
+    <h1>Componente de Pestañas (Tabs)</h1>
+
+    <div class="tabs-nav">
+      <button class="tab-btn active" data-tab="tab-html">HTML</button>
+      <button class="tab-btn" data-tab="tab-css">CSS</button>
+      <button class="tab-btn" data-tab="tab-js">JavaScript</button>
+    </div>
+
+    <div class="tab-panel active" id="tab-html">
+      <h2>Estructura con HTML5</h2>
+      <p>Define la semántica y el contenido accesible de cada pantalla de la aplicación.</p>
+    </div>
+
+    <div class="tab-panel" id="tab-css">
+      <h2>Estilos con CSS3</h2>
+      <p>Controla la presentación visual, el diseño responsive y las variables de tema.</p>
+    </div>
+
+    <div class="tab-panel" id="tab-js">
+      <h2>Interactividad con JavaScript</h2>
+      <p>Gestiona eventos del usuario, manipulación del DOM y consumo de APIs.</p>
+    </div>
+  </main>
+</body>
+</html>

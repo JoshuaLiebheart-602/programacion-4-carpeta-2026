@@ -1,0 +1,18 @@
+body {
+  padding: 24px;
+  font-family: sans-serif;
+}
+
+.btn {
+  display: inline-block;
+  background-color: #2563eb;
+  color: #ffffff;
+  text-decoration: none;
+  padding: 10px 20px;
+  border-radius: 4px;
+}
+
+.btn:hover {
+  background-color: #1e40af;
+  cursor: pointer;
+}

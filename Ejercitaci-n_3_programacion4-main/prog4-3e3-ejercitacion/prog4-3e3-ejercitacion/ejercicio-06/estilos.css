@@ -1,0 +1,29 @@
+body {
+  font-family: system-ui, sans-serif;
+  background-color: #f8fafc;
+  color: #0f172a;
+  transition: background-color 0.25s, color 0.25s;
+  padding: 2rem;
+}
+
+body.dark-theme {
+  background-color: #0f172a;
+  color: #f8fafc;
+}
+
+.contenedor {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 2rem;
+  border: 1px solid #94a3b8;
+  border-radius: 8px;
+}
+
+button {
+  padding: 0.6rem 1.2rem;
+  background-color: #2563eb;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}

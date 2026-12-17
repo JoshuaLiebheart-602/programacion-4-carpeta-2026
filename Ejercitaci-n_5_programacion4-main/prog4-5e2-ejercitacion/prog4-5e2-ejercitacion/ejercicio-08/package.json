@@ -1,0 +1,12 @@
+{
+  "name": "ejercicio-08-npm",
+  "version": "1.0.0",
+  "description": "Proyecto inicializado con NPM y script start personalizado",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [],
+  "author": "Valentín Ortega",
+  "license": "ISC"
+}

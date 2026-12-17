@@ -1,0 +1,1 @@
+Contenido de prueba almacenado en datos.txt para comparar lectura síncrona y asíncrona en Node.js.

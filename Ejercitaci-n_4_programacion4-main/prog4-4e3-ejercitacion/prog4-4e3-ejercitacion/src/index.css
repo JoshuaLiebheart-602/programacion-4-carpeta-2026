@@ -1,0 +1,161 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  background-color: #f1f5f9;
+  color: #0f172a;
+  margin: 0;
+  padding: 2rem 1rem;
+}
+
+.app-container {
+  max-width: 900px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.ejercicio-card {
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  padding: 1.25rem 1.5rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+}
+
+.ejercicio-card h3.titulo-ej {
+  margin-top: 0;
+  color: #1e40af;
+  border-bottom: 1px solid #e2e8f0;
+  padding-bottom: 0.5rem;
+}
+
+.caja-color {
+  width: 100%;
+  height: 110px;
+  border: 2px solid #94a3b8;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  margin-bottom: 0.75rem;
+  transition: background-color 0.2s;
+}
+
+.perfil-card {
+  max-width: 380px;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  padding: 1rem;
+  background-color: #f8fafc;
+}
+
+.perfil-card img {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.galeria-destacada-marco {
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+.galeria-destacada-marco img {
+  width: 100%;
+  max-height: 300px;
+  object-fit: cover;
+  border-radius: 8px;
+  border: 2px solid #2563eb;
+}
+
+.miniaturas-fila {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.miniatura-btn {
+  padding: 0;
+  background: none;
+  border: 2px solid transparent;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.miniatura-btn.activa {
+  border-color: #2563eb;
+}
+
+.miniatura-btn img {
+  width: 90px;
+  height: 65px;
+  object-fit: cover;
+  display: block;
+  border-radius: 4px;
+}
+
+.alerta-box {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #dbeafe;
+  border: 1px solid #2563eb;
+  color: #1e3a8a;
+  padding: 0.85rem 1rem;
+  border-radius: 8px;
+}
+
+.cita-box {
+  background-color: #f8fafc;
+  border-left: 4px solid #2563eb;
+  padding: 1rem;
+  margin-bottom: 0.75rem;
+}
+
+button {
+  padding: 0.45rem 0.9rem;
+  border: none;
+  border-radius: 6px;
+  background-color: #2563eb;
+  color: #ffffff;
+  font-weight: 500;
+  cursor: pointer;
+  margin-right: 0.5rem;
+}
+
+button:hover:not(:disabled) {
+  background-color: #1d4ed8;
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+button.btn-peligro {
+  background-color: #dc2626;
+}
+
+button.btn-activo {
+  background-color: #0f172a;
+}
+
+input[type="text"],
+input[type="password"],
+textarea {
+  padding: 0.45rem 0.7rem;
+  border: 1px solid #94a3b8;
+  border-radius: 6px;
+  font-family: inherit;
+}
+
+textarea {
+  width: 100%;
+  resize: vertical;
+}

@@ -1,0 +1,12 @@
+{
+  "name": "ejercicio-09-lodash",
+  "version": "1.0.0",
+  "description": "Uso del paquete de terceros lodash en Node.js",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "lodash": "^4.17.21"
+  }
+}

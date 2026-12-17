@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Ejercicio 4 - Galería con Delegación de Eventos</title>
+  <link rel="stylesheet" href="estilos.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="contenedor">
+    <h1>Galería Interactiva</h1>
+    <p>Hacé clic en cualquier miniatura para ampliarla.</p>
+
+    <div class="galeria" id="galeria">
+      <img src="https://picsum.photos/id/1015/600/400" alt="Montañas y río">
+      <img src="https://picsum.photos/id/1018/600/400" alt="Sendero en la montaña">
+      <img src="https://picsum.photos/id/1025/600/400" alt="Perro envuelto en manta">
+      <img src="https://picsum.photos/id/1035/600/400" alt="Cascada entre rocas">
+    </div>
+  </main>
+
+  <div class="modal" id="modal" hidden>
+    <div class="modal-contenido">
+      <button class="cerrar" id="btn-cerrar" aria-label="Cerrar modal">&times;</button>
+      <img id="imagen-ampliada" src="" alt="">
+      <p id="descripcion-imagen"></p>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,22 @@
+.elemento {
+  padding: 10px;
+  margin: 8px;
+  font-family: sans-serif;
+  border: 1px solid #333;
+}
+
+.bloque-a {
+  background-color: #fecaca;
+}
+
+.bloque-b {
+  background-color: #bbf7d0;
+}
+
+.linea-a {
+  background-color: #fef08a;
+}
+
+.linea-b {
+  background-color: #bae6fd;
+}

@@ -1,0 +1,11 @@
+{
+  "name": "ejercicio-07-express-params",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.21.0"
+  }
+}
